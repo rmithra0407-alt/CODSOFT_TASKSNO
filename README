@@ -1,0 +1,132 @@
+CODSOFT Blockchain Development Internship Tasks
+
+This repository contains the projects completed as part of my CodSoft Blockchain Development Internship.
+Technologies Used
+
+- Solidity
+- Remix IDE
+- Ethereum Virtual Machine (EVM)
+- Remix VM
+- GitHub
+
+
+Task 1: Simple Storage Smart Contract
+
+Objective
+
+To develop a basic Solidity smart contract that demonstrates how blockchain data is stored and managed.
+
+Features
+
+- Store a single integer value.
+- Set and update the stored value.
+- Retrieve the stored value.
+- Increment and decrement the value.
+- Make the stored value publicly accessible.
+- Validate input where necessary.
+
+Concepts Learned
+
+- Solidity state variables
+- Functions
+- Public visibility
+- Smart contract deployment
+- Blockchain data storage
+
+
+Task 2: Student Certificate Verification
+
+Objective
+
+To develop a blockchain-based certificate verification system that securely stores and verifies academic certificates without relying on centralized databases.
+
+Features
+
+- Store student details such as name, certificate ID, course name, and issue date.
+- Verify certificates using a unique certificate ID.
+- Prevent duplicate certificate IDs.
+- Allow only the contract owner to add certificates.
+- Allow users to verify certificates without modifying stored data.
+- Maintain transparent and tamper-proof certificate information.
+
+Concepts Learned
+
+- Solidity structures and mappings
+- Unique certificate identification
+- Access control
+- Smart contract functions
+- Blockchain-based verification
+
+
+Task 3: To-Do List Smart Contract
+
+Objective
+
+To develop a decentralized task management application using Solidity that stores user tasks securely on the blockchain.
+
+Features
+
+- Add new tasks with task descriptions.
+- Update task status as completed or pending.
+- Retrieve tasks associated with a specific wallet address.
+- Store task creation timestamps.
+- Organize tasks using mappings and structures.
+- Allow users to delete completed tasks.
+- Emit events for task creation and completion.
+
+Concepts Learned
+
+- Solidity structures and mappings
+- Wallet address-based task management
+- Boolean status management
+- Blockchain timestamps
+- Smart contract events
+- Decentralized application development
+
+
+
+Testing and Deployment
+
+The smart contracts are developed, compiled, deployed, and tested using Remix IDE.
+
+Testing Environment
+
+- Remix IDE
+- Remix VM (Ethereum Virtual Machine)
+
+Each task is organized separately to make the source code and documentation easy to understand.
+
+
+Repository Structure
+
+CODSOFT_TASKSNO/
+│
+├── Task-1-Simple-Storage/
+│   ├── README.md
+│   └── SimpleStorage.sol
+│
+├── Task-2-Certificate-Verification/
+│   ├── README.md
+│   └── CertificateVerification.sol
+│
+├── Task-3-ToDo-List/
+│   ├── README.md
+│   └── ToDoList.sol
+│
+└── README.md
+
+
+Learning Outcomes
+
+Through these projects, I gained practical experience in:
+
+- Writing and understanding Solidity smart contracts.
+- Using Remix IDE for smart contract development.
+- Compiling and deploying smart contracts.
+- Working with blockchain data storage.
+- Implementing access control and verification logic.
+- Using mappings, structures, and events.
+- Understanding decentralized applications.
+
+
+
